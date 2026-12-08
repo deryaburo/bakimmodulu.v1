@@ -1,0 +1,34 @@
+
+#imHeader_pluginAppObj_09 {
+	width: 100%;
+}
+#imHeader_pluginAppObj_09 .cd-headline {
+	display: block;
+	font-family: 'Glegoo';
+	font-size: 16px;
+	line-height: 24px;
+	color: rgba(0, 48, 191, 1);
+	font-style: normal;
+	font-weight: bold;
+}
+
+#imHeader_pluginAppObj_09 .cd-headline b,
+#imHeader_pluginAppObj_09 .cd-headline i,
+#imHeader_pluginAppObj_09 .cd-headline em {
+	
+	font-family: 'Glegoo';
+	font-size: 16px;
+	line-height: 24px;
+	color: rgba(0, 48, 191, 1);
+	font-style: normal !important;
+	font-weight: bold;
+}
+
+/* Loading bar color */
+#imHeader_pluginAppObj_09 .cd-headline.loading-bar .cd-words-wrapper::after {
+	background-color: rgba(0, 48, 191, 1);
+}
+
+#imHeader_pluginAppObj_09 .cd-intro {
+	text-align: center;
+}
