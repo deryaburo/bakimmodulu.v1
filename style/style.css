@@ -122,7 +122,7 @@ body.wysiwyg p { margin: 0; line-height: 20px; }
 
 
 /* Page Title */
-#imPgTitle, #imPgTitle a, .imPgTitle, .imPgTitle a { padding-top: 2px; padding-bottom: 2px; margin: 5px 0; font: normal normal bold 14pt 'Poppins'; color: rgba(54, 71, 79, 1); background-color: transparent; text-decoration: none; text-align: left; }
+#imPgTitle, #imPgTitle a, .imPgTitle, .imPgTitle a { padding-top: 2px; padding-bottom: 2px; margin: 5px 0; font: normal normal bold 12pt 'Poppins'; color: rgba(54, 71, 79, 1); background-color: transparent; text-decoration: none; text-align: left; }
 #imPgTitle, .imPgTitle { border-width: 0 0 0 0; border-style: solid; border-color: transparent transparent transparent transparent; }
 #imPgTitle.imTitleMargin, .imPgTitle.imTitleMargin { margin-left: 6px; margin-right: 6px; }
 

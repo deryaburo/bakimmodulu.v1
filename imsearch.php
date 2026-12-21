@@ -18,7 +18,7 @@
 		<link rel="stylesheet" href="style/print.css?2023-2-8-0" media="print" />
 		<link rel="stylesheet" href="style/style.css?2023-2-8-0" media="screen,print" />
 		<link rel="stylesheet" href="style/template.css?2023-2-8-0" media="screen" />
-		<link rel="stylesheet" href="pcss/imsearch.css?2023-2-8-0-639322311128045863" media="screen,print" />
+		<link rel="stylesheet" href="pcss/imsearch.css?2023-2-8-0-639325972342462611" media="screen,print" />
 		<script src="res/jquery.js?2023-2-8-0"></script>
 		<script src="res/x5engine.js?2023-2-8-0" data-files-version="2023-2-8-0"></script>
 		<script>
@@ -26,7 +26,7 @@
 			x5engine.utils.currentPagePath = 'imsearch.php';
 			x5engine.boot.push(function () { x5engine.imPageToTop.initializeButton({}); });
 		</script>
-		<link rel="icon" href="favicon.png?2023-2-8-0-639322311128005270" type="image/png" />
+		<link rel="icon" href="favicon.png?2023-2-8-0-639325972342432626" type="image/png" />
 	</head>
 	<body>
 		<div id="imPageExtContainer">
@@ -46,14 +46,14 @@
 <div class="label-wrapper">
 <div class="label-inner-wrapper">
 		<a class="label" href="index.html">
-PP BAKIM		</a>
+DASHBOARD		</a>
 </div>
 </div>
-	</li><li class="imMnMnLast imPage" data-link-paths=",/dos-bak-m.html">
+	</li><li class="imMnMnLast imPage" data-link-paths=",/qr.html">
 <div class="label-wrapper">
 <div class="label-inner-wrapper">
-		<a class="label" href="dos-bak-m.html">
-DOS BAKIM		</a>
+		<a class="label" href="qr.html">
+QR		</a>
 </div>
 </div>
 	</li></ul></div></div><!-- UNSEARCHABLE END --><script>
@@ -69,7 +69,7 @@ $(function () {$('#imHeader_imMenuObject_03_container ul li').not('.imMnMnSepara
 </script>
 </div><div id="imHeader_imObjectImage_04_wrapper" class="template-object-wrapper"><div id="imHeader_imObjectImage_04"><div id="imHeader_imObjectImage_04_container"><img src="images/divider_header.png" title="" alt="" width="1150" height="10" />
 </div></div></div><div id="imHeader_imObjectImage_07_wrapper" class="template-object-wrapper"><div id="imHeader_imObjectImage_07"><div id="imHeader_imObjectImage_07_container"><a href="index.html" onclick="return x5engine.utils.location('index.html', null, false)"><img src="images/Hamelin_logo.png" title="" alt="" width="240" height="58" />
-</a></div></div></div><div id="imHeader_imObjectImage_08_wrapper" class="template-object-wrapper"><div id="imHeader_imObjectImage_08"><div id="imHeader_imObjectImage_08_container"><a href="qr.html" target="_blank"><img src="images/Derya-yeni-Logo.png" title="" alt="" width="210" height="58" />
+</a></div></div></div><div id="imHeader_imObjectImage_08_wrapper" class="template-object-wrapper"><div id="imHeader_imObjectImage_08"><div id="imHeader_imObjectImage_08_container"><a href="qr.html" onclick="return x5engine.utils.location('qr.html', null, false)"><img src="images/Derya-yeni-Logo.png" title="" alt="" width="210" height="58" />
 </a></div></div></div><div id="imHeader_imHTMLObject_09_wrapper" class="template-object-wrapper"><div id="imHeader_imHTMLObject_09" class="imHTMLObject" style="text-align: center; overflow: hidden;"><!DOCTYPE html>
 <html lang="tr">
 <head>
@@ -108,7 +108,7 @@ $(function () {$('#imHeader_imMenuObject_03_container ul li').not('.imMnMnSepara
 					<div id="imStickyBarContainer">
 						<div id="imStickyBarGraphics"></div>
 						<div id="imStickyBar">
-							<div id="imStickyBarObjects"><div id="imStickyBar_imObjectImage_01_wrapper" class="template-object-wrapper"><div id="imStickyBar_imObjectImage_01"><div id="imStickyBar_imObjectImage_01_container"><a href="index.html" onclick="return x5engine.utils.location('index.html', null, false)"><img src="images/Derya-yeni-Logo_k0iorm8a.png" title="" alt="" width="219" height="60" />
+							<div id="imStickyBarObjects"><div id="imStickyBar_imObjectImage_01_wrapper" class="template-object-wrapper"><div id="imStickyBar_imObjectImage_01"><div id="imStickyBar_imObjectImage_01_container"><a href="index.html" onclick="return x5engine.utils.location('index.html', null, false)"><img src="images/Derya-yeni-Logo_d2wd1wu1.png" title="" alt="" width="219" height="60" />
 </a></div></div></div><div id="imStickyBar_imMenuObject_02_wrapper" class="template-object-wrapper"><!-- UNSEARCHABLE --><div id="imStickyBar_imMenuObject_02"><div id="imStickyBar_imMenuObject_02_container"><div class="hamburger-button hamburger-component"><div><div><div class="hamburger-bar"></div><div class="hamburger-bar"></div><div class="hamburger-bar"></div></div></div></div><div class="hamburger-menu-background-container hamburger-component">
 	<div class="hamburger-menu-background menu-mobile menu-mobile-animated hidden">
 		<div class="hamburger-menu-close-button"><span>&times;</span></div>
@@ -119,14 +119,14 @@ $(function () {$('#imHeader_imMenuObject_03_container ul li').not('.imMnMnSepara
 <div class="label-wrapper">
 <div class="label-inner-wrapper">
 		<a class="label" href="index.html">
-PP BAKIM		</a>
+DASHBOARD		</a>
 </div>
 </div>
-	</li><li class="imMnMnLast imPage" data-link-paths=",/dos-bak-m.html">
+	</li><li class="imMnMnLast imPage" data-link-paths=",/qr.html">
 <div class="label-wrapper">
 <div class="label-inner-wrapper">
-		<a class="label" href="dos-bak-m.html">
-DOS BAKIM		</a>
+		<a class="label" href="qr.html">
+QR		</a>
 </div>
 </div>
 	</li></ul></div></div><!-- UNSEARCHABLE END --><script>

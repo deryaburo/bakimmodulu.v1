@@ -7,8 +7,15 @@ $imSettings['search']['general'] = array(
 	'menu_position' => 'left',
 	'defaultScope' => array(
 		'0' => 'index.html',
-		'4' => 'dos-bak-m.html',
-		'8' => 'qr.html'
+		'8' => 'b_qr.html',
+		'13' => '-bak-m.html',
+		'14' => 'proses.html',
+		'17' => 'p_qr.html',
+		'18' => 'k_qr.html',
+		'19' => 'qr.html',
+		'20' => '-_qr.html',
+		'21' => '-sg.html',
+		'22' => 'kalite.html'
 	),
 	'extendedScope' => array(
 	)

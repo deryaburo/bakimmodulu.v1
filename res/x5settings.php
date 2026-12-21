@@ -36,8 +36,8 @@ $imSettings['password_policy'] = array(
 |	Captcha
 |-------------------------------
 */ImTopic::$captcha_code = "		<div class=\"x5captcha-wrap\">
-			<label for=\"ovqh1wx9-imCpt\">Kontrol kelimesi:</label><br />
-			<input type=\"text\" id=\"ovqh1wx9-imCpt\" class=\"imCpt\" name=\"imCpt\" maxlength=\"5\" />
+			<label for=\"r4pjfr96-imCpt\">Kontrol kelimesi:</label><br />
+			<input type=\"text\" id=\"r4pjfr96-imCpt\" class=\"imCpt\" name=\"imCpt\" maxlength=\"5\" />
 		</div>
 ";
 
