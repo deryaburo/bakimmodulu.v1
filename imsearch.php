@@ -18,7 +18,7 @@
 		<link rel="stylesheet" href="style/print.css?2023-2-8-0" media="print" />
 		<link rel="stylesheet" href="style/style.css?2023-2-8-0" media="screen,print" />
 		<link rel="stylesheet" href="style/template.css?2023-2-8-0" media="screen" />
-		<link rel="stylesheet" href="pcss/imsearch.css?2023-2-8-0-639325972342462611" media="screen,print" />
+		<link rel="stylesheet" href="pcss/imsearch.css?2023-2-8-0-639338045778520578" media="screen,print" />
 		<script src="res/jquery.js?2023-2-8-0"></script>
 		<script src="res/x5engine.js?2023-2-8-0" data-files-version="2023-2-8-0"></script>
 		<script>
@@ -26,7 +26,7 @@
 			x5engine.utils.currentPagePath = 'imsearch.php';
 			x5engine.boot.push(function () { x5engine.imPageToTop.initializeButton({}); });
 		</script>
-		<link rel="icon" href="favicon.png?2023-2-8-0-639325972342432626" type="image/png" />
+		<link rel="icon" href="favicon.png?2023-2-8-0-639338045778486839" type="image/png" />
 	</head>
 	<body>
 		<div id="imPageExtContainer">

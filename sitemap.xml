@@ -2,61 +2,97 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
 	<url>
 		<loc>http://localhost/index.html</loc>
-		<lastmod>2026-12-11</lastmod>
+		<lastmod>2026-12-25</lastmod>
 		<changefreq>monthly</changefreq>
 		<priority>0.5</priority>
 	</url>
 	<url>
 		<loc>http://localhost/b_qr.html</loc>
-		<lastmod>2026-12-16</lastmod>
+		<lastmod>2026-12-25</lastmod>
 		<changefreq>monthly</changefreq>
 		<priority>0.5</priority>
 	</url>
 	<url>
 		<loc>http://localhost/-bak-m.html</loc>
-		<lastmod>2026-12-16</lastmod>
+		<lastmod>2026-12-25</lastmod>
 		<changefreq>monthly</changefreq>
 		<priority>0.5</priority>
 	</url>
 	<url>
 		<loc>http://localhost/proses.html</loc>
-		<lastmod>2026-12-11</lastmod>
+		<lastmod>2026-12-25</lastmod>
 		<changefreq>monthly</changefreq>
 		<priority>0.5</priority>
 	</url>
 	<url>
 		<loc>http://localhost/p_qr.html</loc>
-		<lastmod>2026-12-11</lastmod>
+		<lastmod>2026-12-25</lastmod>
 		<changefreq>monthly</changefreq>
 		<priority>0.5</priority>
 	</url>
 	<url>
 		<loc>http://localhost/k_qr.html</loc>
-		<lastmod>2026-12-11</lastmod>
+		<lastmod>2026-12-25</lastmod>
 		<changefreq>monthly</changefreq>
 		<priority>0.5</priority>
 	</url>
 	<url>
 		<loc>http://localhost/qr.html</loc>
-		<lastmod>2026-12-11</lastmod>
+		<lastmod>2026-12-25</lastmod>
 		<changefreq>monthly</changefreq>
 		<priority>0.5</priority>
 	</url>
 	<url>
 		<loc>http://localhost/-_qr.html</loc>
-		<lastmod>2026-12-11</lastmod>
+		<lastmod>2026-12-25</lastmod>
 		<changefreq>monthly</changefreq>
 		<priority>0.5</priority>
 	</url>
 	<url>
 		<loc>http://localhost/-sg.html</loc>
-		<lastmod>2026-12-11</lastmod>
+		<lastmod>2026-12-25</lastmod>
 		<changefreq>monthly</changefreq>
 		<priority>0.5</priority>
 	</url>
 	<url>
 		<loc>http://localhost/kalite.html</loc>
-		<lastmod>2026-12-11</lastmod>
+		<lastmod>2026-12-25</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>http://localhost/-sg_extruder-makinas-.html</loc>
+		<lastmod>2026-12-25</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>http://localhost/-sg_telli-makinas-.html</loc>
+		<lastmod>2026-12-25</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>http://localhost/-sg_guevenlik-extruder_qr.html</loc>
+		<lastmod>2026-12-25</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>http://localhost/-sg_guevenlik-telli_qr.html</loc>
+		<lastmod>2026-12-25</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>http://localhost/-sg_po-et-makinas-.html</loc>
+		<lastmod>2026-12-25</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.5</priority>
+	</url>
+	<url>
+		<loc>http://localhost/-sg_guevenlik-po-et_qr.html</loc>
+		<lastmod>2026-12-25</lastmod>
 		<changefreq>monthly</changefreq>
 		<priority>0.5</priority>
 	</url>
